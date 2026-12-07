@@ -1,0 +1,2 @@
+find / -user flag01 -type f 2>/dev/null
+systemctl cat gargoyle.service
