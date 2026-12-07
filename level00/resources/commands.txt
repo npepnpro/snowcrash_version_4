@@ -1,0 +1,6 @@
+find / -user flag00 -type f 2>/dev/null
+ls -l /opt/snowcrash/level00/hiro
+file /opt/snowcrash/level00/hiro
+readelf -s /opt/snowcrash/level00/hiro | grep flag
+readelf -SW /opt/snowcrash/level00/hiro
+readelf -x .flag_data /opt/snowcrash/level00/hiro
