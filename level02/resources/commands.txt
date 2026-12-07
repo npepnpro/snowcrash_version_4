@@ -1,0 +1,2 @@
+find / -user flag02 -type f 2>/dev/null
+cat /tmp/kourier_delivery.tmp
