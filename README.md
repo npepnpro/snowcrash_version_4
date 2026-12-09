@@ -16,7 +16,7 @@ This repository documents the investigation process, technical findings, exploit
 - Static and dynamic analysis of applications.
 - Binary protocol analysis and UNIX domain socket communication.
 - Authentication and authorization vulnerability analysis.
-- Non-cryptographic hashing and brute-force search.
+- Non-cryptographic hashing.
 - OS command injection and privilege escalation.
 - WebAssembly and WASI analysis.
 - Technical walkthroughs and CWE vulnerability classifications.
