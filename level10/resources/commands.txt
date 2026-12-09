@@ -1,0 +1,11 @@
+find / -type f -user flag10 2>/dev/null
+id
+ls -l /opt/snowcrash/level10
+cat /opt/snowcrash/level10/pipeline.sh
+wasmtime /opt/snowcrash/level10/enzo.wasm
+less -N /opt/snowcrash/level10/validate.js
+nano /tmp/hash_token.c
+nano /tmp/enzo.wat 
+wat2wasm /tmp/enzo.wat -o /tmp/enzo.wasm 
+cp /tmp/enzo.wasm /opt/snowcrash/level10/enzo.wasm
+/opt/snowcrash/level10/enzo_runner
