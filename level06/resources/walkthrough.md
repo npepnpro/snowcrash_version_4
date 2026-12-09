@@ -208,4 +208,3 @@ This level illustrates the importance of validating configuration data and follo
 - [id(1) — Display user and group information](https://man7.org/linux/man-pages/man1/id.1.html)
 - [find(1) — Search for files in a directory hierarchy](https://man7.org/linux/man-pages/man1/find.1.html)
 - [inode(7) — File permissions and SUID bits](https://man7.org/linux/man-pages/man7/inode.7.html)
-- [exec
