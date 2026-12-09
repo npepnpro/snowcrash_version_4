@@ -83,11 +83,11 @@ For example:
 #### 4. Search loop
 
 ```c
-for (int i = 0; i < 1000000; i++)
+for (int i = 0; i < 1000; i++)
 ```
 
 The loop allows the program to generate and test up to
-one million different candidate strings.
+one thousand different candidate strings.
 
 The integer `i` is incremented after each unsuccessful
 iteration, producing a different input string.
@@ -214,6 +214,6 @@ the program displays:
 The `return 0` statement terminates the program
 successfully.
 
-If no matching hash is found after one million
+If no matching hash is found after one thousand
 iterations, the program terminates without displaying
 a result.
