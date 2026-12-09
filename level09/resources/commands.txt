@@ -1,0 +1,5 @@
+find / -type f -user flag09 2>/dev/null
+id
+ls -l /opt/snowcrash/level09/da5id
+strings /opt/snowcrash/level09/da5id | less
+/opt/snowcrash/level09/da5id Iheartpwnage

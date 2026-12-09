@@ -21,7 +21,7 @@ id
 
 The output shows that `level08` belongs to the `blacksun` group (GID 4007), in addition to the `level08` and `levelgroup` groups.
 
-## Step 3: Inspect `/opt/snowcrash/level08/`
+## Step 3: Inspect `/opt/snowcrash/level08/` permissions
 
 ```bash
 ls -l /opt/snowcrash/level08/
