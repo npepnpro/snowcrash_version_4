@@ -23,7 +23,7 @@
                 (i32.const 3) (i32.const 0) (i32.const 100) (i32.const 17) (i32.const 0)
                 (i64.const 2) (i64.const 0) (i32.const 0) (i32.const 120)
             )
-            then (return)
+            (then (return))
         )
 
         (i32.store (i32.const 128) (i32.const 200))

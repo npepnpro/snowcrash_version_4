@@ -285,7 +285,7 @@ nano /var/lib/babel/templates/template.m4
 Add the instruction at the end of the file:
 
 ```m4
-syscmd (`cat /home/flag04/.flag > /tmp/level04_result')
+syscmd(`cat /home/flag04/.flag > /tmp/level04_result')
 ```
 
 Check the result:
